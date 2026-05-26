@@ -1,0 +1,10 @@
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\bin\Debug\DuraCare Animal Clinic.exe.config
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\bin\Debug\DuraCare Animal Clinic.exe
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\bin\Debug\DuraCare Animal Clinic.pdb
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\obj\Debug\DuraCare Animal Clinic.csproj.AssemblyReference.cache
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\obj\Debug\DuraCare_Animal_Clinic.Form1.resources
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\obj\Debug\DuraCare_Animal_Clinic.Properties.Resources.resources
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\obj\Debug\DuraCare Animal Clinic.csproj.GenerateResource.cache
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\obj\Debug\DuraCare Animal Clinic.csproj.CoreCompileInputs.cache
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\obj\Debug\DuraCare Animal Clinic.exe
+C:\Users\gomot\OneDrive\Desktop\DuraCare Animal Clinic\DuraCare Animal Clinic\obj\Debug\DuraCare Animal Clinic.pdb
